@@ -1,9 +1,9 @@
 def square(n):
-    return n ** 2
+    return n * n
 
 
 def is_even(n):
-     return n % 2 == 0
+    return n % 2 == 0
 
 
 def celsius_to_fahrenheit(c):

@@ -2,15 +2,15 @@
 
 from utils import square, is_even, celsius_to_fahrenheit
 
+# Ask the user for a number
 number = float(input("Enter a number: "))
 
-print("Square:", square(number))
+# Display results
+print(f"Square: {square(number)}")
 
-
-if is_even(number):
-    print("Even: True")
-
+if is_even(int(number)):
+    print("The number is Even.")
 else:
-    print("Even: False")
+    print("The number is Odd.")
 
-print("Fahrenheit:", celsius_to_fahrenheit(number))
+print(f"Fahrenheit: {celsius_to_fahrenheit(number)}")
