@@ -1,11 +1,12 @@
 
 
-from utils import square, is_even, celsius_to_fahrenheit
+from utils import square, is_even, celsius_to_fahrenheit, greet
 
-# Ask the user for a number
+name = input("Enter your name: ")
+print(greet(name))
+
 number = float(input("Enter a number: "))
 
-# Display results
 print(f"Square: {square(number)}")
 
 if is_even(int(number)):
@@ -14,3 +15,5 @@ else:
     print("The number is Odd.")
 
 print(f"Fahrenheit: {celsius_to_fahrenheit(number)}")
+
+
